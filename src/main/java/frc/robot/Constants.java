@@ -75,9 +75,9 @@ public final class Constants {
     public static final Matrix<N3, N1> kSingleTagStdDevs = VecBuilder.fill(6, 6, 4);
     public static final Matrix<N3, N1> kMultiTagStdDevs = VecBuilder.fill(0.5, 0.5, 0.3);
 
-    public static final double VISION_DISTANCE_DISCARD = 10; 
+    public static final double VISION_DISTANCE_DISCARD = 10;
     public static final double MAX_POSE_AMBIGUITY = 0.2;
-    public static final double MAX_AVG_DIST_BETWEEN_LAST_EST_POSES = 0.3; // in meters 
+    public static final double MAX_AVG_DIST_BETWEEN_LAST_EST_POSES = 0.3; // in meters
     public static final double MAX_AVG_SPEED_BETWEEN_LAST_EST_POSES = MAX_AVG_DIST_BETWEEN_LAST_EST_POSES * 50.;
     public static final int NUM_LAST_EST_POSES = 3;
     public static final double STD_DEV_SCALER = 30;
@@ -85,6 +85,10 @@ public final class Constants {
 
     // --- vision subsystem ---
     // (camera setup)
+    public static final int MIN_NUM_CAMERA_READINGS = 2;
+    public static final double MAX_VISION_READING_DISTANCE = 0.5; // meters from mean position
+
+    // Set both the PhotonVision name and robot-to-camera transform to enable a camera.
     public static final String CAMERA1_NAME = null;
     public static final String CAMERA2_NAME = null;
     public static final Transform3d ROBOT_TO_CAM1_3D = null;
